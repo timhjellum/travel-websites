@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://travel-websites.netlify.app/sitemap.xml
+Sitemap: https://travel-websites-case-study.netlify.app/sitemap.xml
